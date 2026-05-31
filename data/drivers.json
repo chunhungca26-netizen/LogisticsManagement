@@ -1,0 +1,10 @@
+[
+    {
+        "user_id": "1001",
+        "name": "Tran Van A",
+        "phone": "0982768432",
+        "license_number": "13452",
+        "is_available": true,
+        "current_vehicle_id": null
+    }
+]
